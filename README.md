@@ -3,40 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.liastra.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=640&height=40&lines=%3E+CEO+%26+Founder+%40+LIASTRA+Institute;%3E+NASA+TOPScience+%C2%B7+NASA+OSDR+AWG+Researcher;%3E+Biomedical+Research+%C3%97+Astronomy+%C3%97+AI;%3E+Building+tools+for+science+and+space_" alt="typing" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.liastra.com"><img src="https://img.shields.io/badge/liastra.com-000000?style=for-the-badge&logo=rocket&logoColor=white" /></a>
   <a href="https://linkedin.com/in/marina-freitas-596094184"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:marinacorreafreitas27@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=aniramanin&style=for-the-badge&color=000000&label=VIEWS" />
 </p>
 
-<br/>
-
 ## `~/about-me`
 
-```js
-const marina = {
-  role: [
-    "CEO & Founder @ LIASTRA Institute",
-    "NASA TOPScience",
-    "NASA OSDR AWG Researcher",
-  ],
-  education: {
-    bsc:      "Biomedical Research · Univ. of Aveiro",
-    postgrad: "Astronomy, AI & Data Science · FGE-SP",
-  },
-  based:     "Rio de Janeiro · 🇧🇷 🇵🇹",
-  speaks:    ["Portuguese", "English", "Spanish"],
-  interests: ["space biomedicine", "astrophysics", "AI", "sci-ed"],
-  learning:  ["backend", "LLM agents", "Docker", "CI/CD"],
-  mission:   "make space science accessible to all 🚀",
-};
-```
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="about me" />
+</p>
 
 ## `~/stack`
 
