@@ -1,78 +1,75 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111111,100:2B2B2B&height=220&section=header&text=Marina%20Freitas&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Astronomy%20%E2%80%A2%20Space%20Biomedicine%20%E2%80%A2%20AI&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Marina Freitas" />
+  <img src="./assets/banner.svg" width="100%" alt="Marina Freitas — Astronomy · Space Biomedicine · AI" />
 </p>
 
 <p align="center">
   <a href="https://www.liastra.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=620&lines=CEO+%26+Founder+of+LIASTRA+Institute+%F0%9F%9A%80;NASA+TOPScience+%E2%80%A2+NASA+OSDR+AWG+Researcher+%F0%9F%9B%B0%EF%B8%8F;Biomedical+Research+%C3%97+Astronomy+%C3%97+AI+%F0%9F%A7%AC;Building+tools+for+science+and+space+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=640&height=40&lines=%3E+CEO+%26+Founder+%40+LIASTRA+Institute;%3E+NASA+TOPScience+%C2%B7+NASA+OSDR+AWG+Researcher;%3E+Biomedical+Research+%C3%97+Astronomy+%C3%97+AI;%3E+Building+tools+for+science+and+space_" alt="typing" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.liastra.com"><img src="https://img.shields.io/badge/LIASTRA-Institute-000000?style=for-the-badge&logo=starship&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/marina-freitas-596094184"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:marinacorreafreitas27@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=aniramanin&style=for-the-badge&color=000000&label=PROFILE+VIEWS" />
+  <a href="https://www.liastra.com"><img src="https://img.shields.io/badge/liastra.com-000000?style=for-the-badge&logo=rocket&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/marina-freitas-596094184"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:marinacorreafreitas27@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=aniramanin&style=for-the-badge&color=000000&label=VIEWS" />
 </p>
 
----
+<br/>
 
-## 🪐 About me
+## `~/about-me`
 
-- 🚀 **CEO, Founder & President** of [LIASTRA Institute](https://www.liastra.com) — International League of Astronomy
-- 🛰️ **NASA TOPScience** & **NASA OSDR AWG** researcher
-- 🧬 B.Sc. Biomedical Research — **University of Aveiro**
-- 🔭 Postgraduate in Astronomy, AI, Data Science & ML — **FGE-SP · SpaceToday Academy**
-- 📍 Rio de Janeiro, Brazil · 🇧🇷 🇵🇹
-- 🗣️ Portuguese · English · Spanish
-- 🌱 Currently learning: **backend, LLM agents, DevOps & CI/CD**
+```js
+const marina = {
+  role:       ["CEO & Founder @ LIASTRA Institute", "NASA TOPScience", "NASA OSDR AWG Researcher"],
+  education:  {
+    bsc:      "Biomedical Research — University of Aveiro",
+    postgrad: "Astronomy, AI, Data Science & ML — FGE-SP · SpaceToday Academy",
+  },
+  based:      "Rio de Janeiro 🇧🇷  ·  roots in 🇧🇷 🇵🇹",
+  speaks:     ["Portuguese", "English", "Spanish"],
+  interests:  ["space biomedicine", "astrophysics", "AI agents", "science education"],
+  learning:   ["backend", "LLM agents", "Docker", "CI/CD"],
+  mission:    "make space science accessible to everyone 🚀",
+};
+```
 
----
-
-## 🛠️ Tech stack
+## `~/stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,astro,html,css,react,threejs&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,astro,react,threejs,html,css&theme=dark&perline=9" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=supabase,vercel,docker,git,github,linux,vscode,figma,sklearn&perline=9" />
+  <img src="https://skillicons.dev/icons?i=supabase,vercel,docker,git,github,linux,vscode,figma,sklearn&theme=dark&perline=9" />
 </p>
 
----
-
-## 🌌 Featured projects
+## `~/missions`
 
 <p align="center">
-  <a href="https://github.com/aniramanin/bioorbit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=bioorbit&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF" /></a>
-  <a href="https://github.com/aniramanin/hadron-astrophysics-observatory"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=hadron-astrophysics-observatory&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF" /></a>
-  <a href="https://github.com/aniramanin/missao-liastra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=missao-liastra&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF" /></a>
-  <a href="https://github.com/aniramanin/liastra-site"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=liastra-site&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF" /></a>
+  <a href="https://github.com/aniramanin/bioorbit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=bioorbit&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
+  <a href="https://github.com/aniramanin/hadron-astrophysics-observatory"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=hadron-astrophysics-observatory&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
+  <a href="https://github.com/aniramanin/missao-liastra"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=missao-liastra&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
+  <a href="https://github.com/aniramanin/liastra-site"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=liastra-site&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
 </p>
 
-| | Project | What it is |
-|:-:|---|---|
-| 🩺 | [**BioOrbit**](https://github.com/aniramanin/bioorbit) | Offline-first health monitoring for astronauts · NASA Space Apps 2026 |
-| 🌠 | [**Hadron**](https://github.com/aniramanin/hadron-astrophysics-observatory) | Computational astrophysics observatory with 3D simulations and live science data |
-| 🧑‍🚀 | [**Missão LIASTRA**](https://github.com/aniramanin/missao-liastra) | 3D mission simulator for all ages · Junior Astronaut Mission Trainer |
-| 🌐 | [**liastra.com**](https://github.com/aniramanin/liastra-site) | LIASTRA Institute website, built with Astro |
-
----
-
-## 📊 GitHub stats
+## `~/telemetry`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aniramanin&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniramanin&layout=compact&langs_count=8&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aniramanin&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&ring_color=FFFFFF&border_color=262626&border_radius=12" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=aniramanin&theme=dark&background=000000&border=262626&border_radius=12&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=B3B3B3&dates=666666&stroke=262626" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aniramanin&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" />
+  <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
 </p>
-
----
 
 <p align="center">
-  <i>“Somewhere, something incredible is waiting to be known.” — Carl Sagan</i>
+  <img width="100%" src="./dist/snake-dark.svg" alt="contribution snake" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2B2B,50:111111,100:000000&height=120&section=footer" width="100%" />
+<br/>
+
+<p align="center">
+  <sub><i>“Somewhere, something incredible is waiting to be known.” — Carl Sagan</i></sub>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:262626,50:111111,100:000000&height=110&section=footer" width="100%" />
