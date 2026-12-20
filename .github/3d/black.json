@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-black.svg",
+  "backgroundColor": "#000000",
+  "foregroundColor": "#e6e6e6",
+  "strongColor": "#ffffff",
+  "weakColor": "#8a8a8a",
+  "radarColor": "#ffffff",
+  "growingAnimation": true,
+  "contribColors": ["#1a1a1a", "#4d4d4d", "#808080", "#b3b3b3", "#ffffff"]
+}
