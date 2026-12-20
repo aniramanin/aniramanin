@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="507" viewBox="0 0 1200 507">
-<rect x="0.5" y="0.5" width="1199" height="506" rx="14" fill="#000" stroke="#ffffff" stroke-opacity="0.14"/>
-<path d="M14.5 .5h1171a14 14 0 0 1 14 14v28h-1199v-28a14 14 0 0 1 14-14z" fill="#0d0d0d"/>
-<line x1="1" y1="42.5" x2="1199" y2="42.5" stroke="#fff" stroke-opacity="0.1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="507" viewBox="0 0 860 507">
+<rect x="0.5" y="0.5" width="859" height="506" rx="14" fill="#000" stroke="#ffffff" stroke-opacity="0.14"/>
+<path d="M14.5 .5h831a14 14 0 0 1 14 14v28h-859v-28a14 14 0 0 1 14-14z" fill="#0d0d0d"/>
+<line x1="1" y1="42.5" x2="859" y2="42.5" stroke="#fff" stroke-opacity="0.1"/>
 <circle cx="26" cy="21" r="6.5" fill="#3a3a3a"/><circle cx="48" cy="21" r="6.5" fill="#3a3a3a"/><circle cx="70" cy="21" r="6.5" fill="#3a3a3a"/>
-<text x="600.0" y="26" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#777">marina@liastra: ~/about-me</text>
+<text x="430.0" y="26" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#777">marina@liastra: ~/about-me</text>
 <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve">
 <clipPath id="c0"><rect x="30" y="61" height="27" width="0"><animate attributeName="width" from="0" to="86" begin="0.30s" dur="0.48s" fill="freeze" calcMode="linear"/></rect></clipPath>
 <text x="32" y="78" clip-path="url(#c0)"><tspan fill="#7a7a7a">$ </tspan><tspan fill="#e0e0e0">whoami</tspan></text>
