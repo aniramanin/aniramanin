@@ -63,7 +63,7 @@ const marina = {
 </p>
 
 <p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
+  <img width="100%" src="./profile-3d-contrib/profile-black.svg" alt="3D contribution graph" />
 </p>
 
 <p align="center">
