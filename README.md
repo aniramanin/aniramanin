@@ -21,16 +21,20 @@
 
 ```js
 const marina = {
-  role:       ["CEO & Founder @ LIASTRA Institute", "NASA TOPScience", "NASA OSDR AWG Researcher"],
-  education:  {
-    bsc:      "Biomedical Research — University of Aveiro",
-    postgrad: "Astronomy, AI, Data Science & ML — FGE-SP · SpaceToday Academy",
+  role: [
+    "CEO & Founder @ LIASTRA Institute",
+    "NASA TOPScience",
+    "NASA OSDR AWG Researcher",
+  ],
+  education: {
+    bsc:      "Biomedical Research · Univ. of Aveiro",
+    postgrad: "Astronomy, AI & Data Science · FGE-SP",
   },
-  based:      "Rio de Janeiro 🇧🇷  ·  roots in 🇧🇷 🇵🇹",
-  speaks:     ["Portuguese", "English", "Spanish"],
-  interests:  ["space biomedicine", "astrophysics", "AI agents", "science education"],
-  learning:   ["backend", "LLM agents", "Docker", "CI/CD"],
-  mission:    "make space science accessible to everyone 🚀",
+  based:     "Rio de Janeiro · 🇧🇷 🇵🇹",
+  speaks:    ["Portuguese", "English", "Spanish"],
+  interests: ["space biomedicine", "astrophysics", "AI", "sci-ed"],
+  learning:  ["backend", "LLM agents", "Docker", "CI/CD"],
+  mission:   "make space science accessible to all 🚀",
 };
 ```
 
@@ -48,7 +52,7 @@ const marina = {
   <a href="https://github.com/aniramanin/bioorbit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=bioorbit&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
   <a href="https://github.com/aniramanin/hadron-astrophysics-observatory"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=hadron-astrophysics-observatory&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
   <a href="https://github.com/aniramanin/missao-liastra"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=missao-liastra&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
-  <a href="https://github.com/aniramanin/liastra-site"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=liastra-site&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
+  <a href="https://github.com/aniramanin/orbita"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aniramanin&repo=orbita&theme=dark&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&border_radius=12" /></a>
 </p>
 
 ## `~/telemetry`
